@@ -7,450 +7,188 @@
 <meta name="color-scheme" content="light">
 <title>TechNext BIR Toolkit Plan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#3167CA;--b700:#1E4691;--b300:#6FA0F5;--b100:#DDE7F8;--b050:#EAF0FB;--ink:#1F1F3D;--body:#4C4C63;--muted:#8888A0;--line:#E7E4E9;--alt:#FAF9FB;--ok:#137A4A;--ok050:#E7F4EC;--red:#D93A30;--red050:#FCECEB;--amber:#A96B00;--amber050:#FDF6E9;--violet:#5B4BC4;--violet050:#EFEDFB;--teal:#0F7C86;--teal050:#E5F4F5}
+:root{--blue:#3167CA;--b700:#1E4691;--b300:#6FA0F5;--b100:#DDE7F8;--b050:#EAF0FB;--ink:#1F1F3D;--body:#4C4C63;--muted:#8888A0;--line:#E7E4E9;--alt:#FAF9FB;--ok:#137A4A;--ok050:#E7F4EC;--red:#D93A30;--red050:#FCECEB;--amber:#A96B00;--amber050:#FDF6E9;--violet:#5B4BC4;--violet050:#EFEDFB}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--body);background:#fff}
+body{font:400 14.5px/1.5 Inter,system-ui,sans-serif;color:var(--body);background:var(--alt)}
 a{color:var(--blue)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
-header.nav img{height:30px}
-header.nav nav{margin-left:auto;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-header.nav nav a{font:600 14px/1 Inter;color:var(--body);text-decoration:none}
-header.nav nav a:hover{color:var(--blue)}
-section{padding:72px 0}
-section.alt{background:var(--alt)}
-section.tint{background:linear-gradient(180deg,#F7FAFF 0%,#E4EDFB 100%)}
-.eyebrow{font:700 13px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.02em}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.06;font-weight:800;padding-bottom:4px}
-h2{font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:800;padding-bottom:4px}
-h3{font-size:19px;line-height:1.3;font-weight:700}
-.hl{color:var(--blue)}
-.nw{white-space:nowrap}
-.lead{font-size:19px;max-width:780px;margin-top:16px}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.pill{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 Inter;border-radius:999px;padding:10px 14px;border:1px solid var(--line);background:#fff;color:var(--ink)}
-.pill.amber{background:var(--amber050);color:var(--amber);border-color:rgba(169,107,0,.25)}
-.pill.blue{background:var(--b050);color:var(--b700);border-color:var(--b100)}
-.pill.ok{background:var(--ok050);color:var(--ok);border-color:rgba(19,122,74,.2)}
-.dot{width:8px;height:8px;border-radius:50%;background:currentColor}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
-.card p{margin-top:8px;font-size:16px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.big{font:800 40px/1 "Plus Jakarta Sans";color:var(--blue)}
-.tw{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px;background:#fff}
-table{width:100%;border-collapse:collapse;font-size:15.5px;min-width:720px}
-th{text-align:left;font:700 12.5px/1.3 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--alt);padding:14px 16px;border-bottom:1px solid var(--line)}
-td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 20px 32px}
+h1,h2{font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.02em}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.1;font-weight:800}
+h2{font-size:17px;line-height:1.2;font-weight:800;margin-bottom:10px;display:flex;align-items:baseline;gap:8px}
+h2 small{font:600 11px/1 Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.hl{color:var(--blue)}.nw{white-space:nowrap}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,#F7FAFF,#E4EDFB);border:1px solid var(--b100);border-radius:14px;padding:18px 20px}
+.top img{height:24px;margin-bottom:10px;display:block}
+.top p{margin-top:6px;max-width:640px}
+.kpis{display:flex;gap:8px;flex-wrap:wrap}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-align:center;min-width:78px}
+.kpi b{display:block;font:800 22px/1 "Plus Jakarta Sans";color:var(--blue)}
+.kpi span{font-size:11.5px;color:var(--muted)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g2 .box,.g3 .box{margin-top:14px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font:700 10.5px/1.2 Inter;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
-td b{color:var(--ink)}
-.fmt{display:inline-block;font:700 11.5px/1 Inter;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:6px 8px;white-space:nowrap;margin:0 4px 4px 0}
-.f-pdf{background:var(--red050);color:var(--red)}
-.f-sheet{background:var(--ok050);color:var(--ok)}
-.f-html{background:var(--b050);color:var(--b700)}
-.f-video{background:var(--violet050);color:var(--violet)}
-.st{display:inline-block;font:700 12px/1 Inter;border-radius:999px;padding:6px 10px;white-space:nowrap}
-.st.ok{background:var(--ok050);color:var(--ok)}.st.wait{background:var(--amber050);color:var(--amber)}.st.no{background:var(--b050);color:var(--b700)}
-.gate{font:600 13px/1.3 Inter;white-space:nowrap}
-.gate.open{color:var(--ok)}.gate.lock{color:var(--b700)}
-.cat{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
-.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:10px}
-.item .top{display:flex;align-items:baseline;gap:12px}
-.item .n{font:800 22px/1 "Plus Jakarta Sans";color:var(--b300);min-width:30px}
-.item h3{font-size:18px}
-.item p{font-size:15.5px}
-.item .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
-.item .meta b{color:var(--ink);font-weight:600}
-.note{display:block;background:var(--amber050);border:1px solid rgba(169,107,0,.22);border-radius:14px;padding:16px 20px;color:#5d4500;margin-top:24px;font-size:16px}
-.note b{color:#4a3700}
-.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:28px;counter-reset:f}
-.flow .card{padding:18px;position:relative}
-.flow .card:before{counter-increment:f;content:counter(f,decimal-leading-zero);display:block;font:800 22px/1 "Plus Jakarta Sans";color:var(--b300);margin-bottom:10px}
-.flow h3{font-size:16px}
-.flow p{font-size:14.5px}
-/* mock */
-.mock{margin-top:32px;border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 30px 60px -30px rgba(31,31,61,.25),0 12px 28px -12px rgba(49,103,202,.3)}
-.mbar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
-.mbar i{width:11px;height:11px;border-radius:50%;display:block}
-.mbar i:nth-child(1){background:#FF5F57}.mbar i:nth-child(2){background:#FEBC2E}.mbar i:nth-child(3){background:#28C840}
-.mbar span{margin-left:10px;font:500 13px/1 Inter;color:var(--muted);background:var(--alt);border-radius:6px;padding:7px 12px}
-.mbody{padding:28px;background:linear-gradient(180deg,#F7FAFF 0%,#fff 55%)}
-.mhero{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
-.mhero h4{font:800 30px/1.12 "Plus Jakarta Sans";color:var(--ink);letter-spacing:-.02em}
-.mhero p{font-size:15px;margin-top:10px}
-.mform{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;box-shadow:0 12px 28px -18px rgba(49,103,202,.5)}
-.mform .f{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--muted)}
-.mform .b{background:var(--blue);color:#fff;border-radius:8px;padding:12px;font:700 14px/1 Inter;text-align:center}
-.mform small{font-size:12px;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 16px}
-.chip{font:600 13px/1 Inter;border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#fff;color:var(--body)}
-.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
-.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.mcard{border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px}
-.mcard .th{height:70px;border-radius:8px;background:linear-gradient(135deg,var(--b050),#fff);border:1px solid var(--b100)}
-.mcard b{font:700 14px/1.3 Inter;color:var(--ink)}
-.mcard em{font-style:normal;font-size:12px;font-weight:600}
-.dec{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-.dec:last-child{border-bottom:0}
-.dec>b{font:800 18px/1.2 "Plus Jakarta Sans";color:var(--blue)}
-.rules{columns:2;column-gap:32px;margin-top:24px;padding-left:18px}
-.rules li{margin:6px 0;break-inside:avoid}
-.wave{border-left:3px solid var(--b300);padding:4px 0 4px 20px;margin-top:22px}
-.wave h3{font-size:18px}
-.wave p{font-size:16px;margin-top:6px}
-footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--muted)}
-@media (max-width:900px){.grid2,.grid3,.cat{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.rules{columns:1}section{padding:52px 0}.mhero{grid-template-columns:1fr}.mgrid{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.flow{grid-template-columns:1fr}header.nav nav{display:none}.mbody{padding:18px}.mgrid{grid-template-columns:1fr}}
+td b{color:var(--ink);font-weight:600}
+td.n{font:800 13px/1.5 "Plus Jakarta Sans";color:var(--b300);width:26px}
+.f{display:inline-block;font:700 10px/1 Inter;letter-spacing:.04em;text-transform:uppercase;border-radius:5px;padding:4px 6px;white-space:nowrap;margin:1px 2px 1px 0}
+.pdf{background:var(--red050);color:var(--red)}.xls{background:var(--ok050);color:var(--ok)}.vid{background:var(--violet050);color:var(--violet)}.web{background:var(--b050);color:var(--b700)}
+.o{color:var(--ok);font-weight:600;white-space:nowrap}.l{color:var(--b700);font-weight:600;white-space:nowrap}
+.s{display:inline-block;font:700 10.5px/1 Inter;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.s1{background:var(--blue);color:#fff}.s2{background:var(--b100);color:var(--b700)}.s3{background:var(--b050);color:var(--b700)}.sd{background:var(--ok050);color:var(--ok)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flow span{background:var(--b050);color:var(--b700);font-weight:600;font-size:13px;border-radius:8px;padding:7px 10px}
+.flow i{color:var(--b300);font-style:normal;font-weight:700}
+ul{padding-left:16px}li{margin:3px 0}
+li b{color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;background:var(--alt);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+.dec{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 20px}
+.dec div{padding:5px 0;border-bottom:1px solid var(--line)}
+.dec b{font:800 13px "Plus Jakarta Sans";color:var(--blue);display:inline-block;width:34px}
+.foot{font-size:12px;color:var(--muted);margin-top:14px}
+@media (max-width:820px){.g2,.g3,.dec{grid-template-columns:1fr}}
+@media (max-width:560px){.hide-sm{display:none}}
 </style>
 </head>
-<body>
+<body><div class="wrap">
 
-<header class="nav"><div class="wrap">
-  <img src="logo-horizontal.png" alt="TechNext">
-  <nav>
-    <a href="#idea">The idea</a><a href="#catalogue">What's inside</a><a href="#how">How it works</a><a href="#page">Toolkit page</a><a href="#sales">CRM + sales</a><a href="#emails">Emails</a><a href="#distribution">Distribution</a><a href="#measure">Measure</a><a href="#build">Build order</a><a href="#decisions">Decisions</a>
-  </nav>
-</div></header>
-
-<!-- HERO -->
-<section class="tint">
-  <div class="wrap">
-    <div class="eyebrow">Lead magnet plan · TechNext</div>
-    <h1>The Free <span class="hl nw">BIR Toolkit</span><br>for finance teams</h1>
-    <p class="lead">One library of downloads that business owners and accountants actually use at work: guides, ready-made spreadsheets, short videos and online tools. One sign-up unlocks everything. What people download tells sales what they need, and every item ends with “Talk to BIR Expert Adviser”.</p>
-    <div class="pills">
-      <span class="pill blue"><span class="dot"></span>14 materials · 4 formats</span>
-      <span class="pill ok"><span class="dot"></span>Item 01 built (draft)</span>
-      <span class="pill amber"><span class="dot"></span>Plan only · owner decisions open</span>
-    </div>
+<div class="top">
+  <div>
+    <img src="logo-horizontal.png" alt="TechNext">
+    <h1>The Free <span class="hl nw">BIR Toolkit</span> · lead magnet plan</h1>
+    <p>One library of work tools for owners and accountants. <b>One free sign-up unlocks all.</b> Downloads tell sales the need; every item ends with “Talk to BIR Expert Adviser”.</p>
   </div>
-</section>
-
-<!-- IDEA -->
-<section id="idea">
-  <div class="wrap">
-    <div class="eyebrow">The idea</div>
-    <h2>A library, <span class="hl">not a single PDF</span></h2>
-    <p class="lead">A single checklist gives one reason to sign up and dies after 31 December. A toolkit gives many reasons, keeps working after the deadline and shows us exactly where each lead is stuck.</p>
-    <div class="grid3">
-      <div class="card"><h3>More reasons to sign up</h3><p>An owner comes for the coverage check, an accountant for the 2307 workbook, a seller for the payout sheet. Same form, same library.</p></div>
-      <div class="card"><h3>Each item is an ad angle</h3><p>Every download is its own ad or post. We test which item pulls the cheapest real leads and put more spend behind it.</p></div>
-      <div class="card"><h3>Downloads reveal the need</h3><p>The items a lead opens tell Jeric the pain before the first call. A quote comparison download means they are buying now.</p></div>
-      <div class="card"><h3>Lasts past 31 December</h3><p>Templates, close checklists and reconciliation workbooks are useful every month, so the toolkit keeps bringing leads in 2027.</p></div>
-      <div class="card"><h3>Works with any system</h3><p>The templates work whatever software the reader uses today. That earns trust first, then the call shows what a proper set-up changes.</p></div>
-      <div class="card"><h3>Accounting firms share it</h3><p>Firms answer every BIR question their clients ask. A client-ready kit lets one firm put the toolkit in front of dozens of businesses.</p></div>
-    </div>
-
-    <h3 style="margin-top:48px">Who it serves</h3>
-    <div class="tw"><table>
-      <tr><th>Reader</th><th>What they need now (from our research)</th><th>Their best first downloads</th></tr>
-      <tr><td><b>Business owners</b></td><td>“Are we covered?”, “why are the quotes so high?”, one system instead of five apps</td><td>02 Coverage Self-Check · 01 Field Guide · 09 Quote Comparison Sheet · 11 Short videos</td></tr>
-      <tr><td><b>Finance and accounting staff</b></td><td>Clean customer data, 2307 / SLSP / SAWT that agree with the books, a month-end that closes</td><td>04 Master Data Clean-up · 06 2307 Tie-out Workbook · 07 Close Checklist · 05 Sample Reports Pack</td></tr>
-      <tr><td><b>Online sellers</b></td><td>Named in the e-invoicing scope; marketplace payouts net of fees and withheld tax</td><td>02 Coverage Self-Check · 08 Payout Reconciliation Sheet · 01 Field Guide</td></tr>
-      <tr><td><b>Accounting and bookkeeping firms</b></td><td>A simple way to brief many clients at once</td><td>14 Firm Client Kit · 10 BIR Terms · 13 Masterclass</td></tr>
-    </table></div>
+  <div class="kpis">
+    <div class="kpi"><b>14</b><span>materials</span></div>
+    <div class="kpi"><b>4</b><span>formats</span></div>
+    <div class="kpi"><b>1</b><span>sign-up</span></div>
+    <div class="kpi"><b>1/14</b><span>built</span></div>
   </div>
-</section>
+</div>
 
-<!-- CATALOGUE -->
-<section class="alt" id="catalogue">
-  <div class="wrap">
-    <div class="eyebrow">What's inside</div>
-    <h2>14 materials in <span class="hl">4 formats</span></h2>
-    <div class="grid4">
-      <div class="card"><span class="fmt f-pdf">PDF</span><div class="big" style="margin-top:12px">6</div><p>Guides, sample packs and checklists to read or print</p></div>
-      <div class="card"><span class="fmt f-sheet">Templates</span><div class="big" style="margin-top:12px">6</div><p>Excel files, plus a Google Sheets “make a copy” link</p></div>
-      <div class="card"><span class="fmt f-video">Video</span><div class="big" style="margin-top:12px">3</div><p>Short explainers, a walkthrough and a recorded masterclass</p></div>
-      <div class="card"><span class="fmt f-html">HTML tools</span><div class="big" style="margin-top:12px">2</div><p>A self-check that runs in the browser and a plain-English glossary</p></div>
-    </div>
-    <p class="note"><b>Open</b> items need no sign-up: they build trust, rank in search and AI answers, and lead into the form. <b>Unlocked</b> items come with the one free sign-up.</p>
+<div class="box">
+  <h2><small>01</small>What's inside</h2>
+  <div class="tw"><table>
+    <tr><th>#</th><th>Material</th><th>Format</th><th class="hide-sm">For</th><th>Access</th><th>Set</th></tr>
+    <tr><td class="n">01</td><td><b>BIR E-Invoicing Field Guide</b> · coverage, myths, 8 checks, provider questions</td><td><span class="f pdf">PDF 9p</span></td><td class="hide-sm">Owners, finance</td><td class="l">Sign-up</td><td><span class="s sd">Built</span></td></tr>
+    <tr><td class="n">02</td><td><b>Coverage Self-Check</b> · yes/no → covered or exempt + gap list, no score</td><td><span class="f web">HTML</span></td><td class="hide-sm">Owners, sellers</td><td class="o">Open</td><td><span class="s s1">1</span></td></tr>
+    <tr><td class="n">03</td><td><b>8-Check Team Tracker</b> · owner, status, due per check</td><td><span class="f xls">Excel</span><span class="f xls">Sheets</span></td><td class="hide-sm">Finance teams</td><td class="l">Sign-up</td><td><span class="s s1">1</span></td></tr>
+    <tr><td class="n">04</td><td><b>Customer Master Data Clean-up</b> · flags bad TINs, branch codes, addresses, duplicates</td><td><span class="f xls">Excel</span><span class="f xls">Sheets</span></td><td class="hide-sm">Finance staff</td><td class="l">Sign-up</td><td><span class="s s1">1</span></td></tr>
+    <tr><td class="n">09</td><td><b>Provider Quote Comparison</b> · 7 questions × 3 quotes</td><td><span class="f xls">Excel</span><span class="f xls">Sheets</span></td><td class="hide-sm">Owners</td><td class="l">Sign-up</td><td><span class="s s1">1</span></td></tr>
+    <tr><td class="n">10</td><td><b>BIR Terms in Plain English</b> · CAS, CBA, EIS, ESP, 2307, SLSP, SAWT…</td><td><span class="f web">HTML</span><span class="f pdf">PDF</span></td><td class="hide-sm">Everyone</td><td class="o">Open</td><td><span class="s s1">1</span></td></tr>
+    <tr><td class="n">05</td><td><b>BIR CAS Sample Reports Pack</b> · books, 2307, SLSP, SAWT annotated</td><td><span class="f pdf">PDF</span></td><td class="hide-sm">Accountants</td><td class="l">Sign-up</td><td><span class="s s2">2</span></td></tr>
+    <tr><td class="n">06</td><td><b>2307 vs SAWT Tie-out Workbook</b> · missing certificates per customer</td><td><span class="f xls">Excel</span><span class="f xls">Sheets</span></td><td class="hide-sm">Accountants</td><td class="l">Sign-up</td><td><span class="s s2">2</span></td></tr>
+    <tr><td class="n">07</td><td><b>Month-End Close Checklist</b> · close and lock steps</td><td><span class="f pdf">PDF</span><span class="f xls">Sheets</span></td><td class="hide-sm">Finance teams</td><td class="l">Sign-up</td><td><span class="s s2">2</span></td></tr>
+    <tr><td class="n">08</td><td><b>Marketplace Payout Recon</b> · Shopee, Lazada, TikTok Shop fees + withheld tax</td><td><span class="f xls">Excel</span><span class="f xls">Sheets</span></td><td class="hide-sm">Online sellers</td><td class="l">Sign-up</td><td><span class="s s2">2</span></td></tr>
+    <tr><td class="n">11</td><td><b>“E-invoicing in 3 minutes”</b> · 3 shorts, double as Reels/TikTok</td><td><span class="f vid">Video</span></td><td class="hide-sm">Owners</td><td class="o">Open</td><td><span class="s s2">2</span></td></tr>
+    <tr><td class="n">12</td><td><b>Walkthrough: one sale → BIR outputs</b> · ~8 min, sample data</td><td><span class="f vid">Video</span></td><td class="hide-sm">Finance teams</td><td class="l">Sign-up</td><td><span class="s s3">3</span></td></tr>
+    <tr><td class="n">13</td><td><b>Masterclass: year-end e-invoicing</b> · 30 min + slides</td><td><span class="f vid">Video</span><span class="f pdf">PDF</span></td><td class="hide-sm">Finance, firms</td><td class="l">Sign-up</td><td><span class="s s3">3</span></td></tr>
+    <tr><td class="n">14</td><td><b>Accounting Firm Client Kit</b> · briefing PDF + client email + self-check link</td><td><span class="f pdf">PDF</span><span class="f xls">Email</span></td><td class="hide-sm">Accounting firms</td><td class="l">Sign-up</td><td><span class="s s3">3</span></td></tr>
+  </table></div>
+  <p class="foot" style="margin-top:8px"><b>Packs</b> (page filters + ad angles): Owner 02·01·09·11 · Finance Team 03·04·05·06·07·12 · Online Seller 02·08·01 · Accounting Firm 14·10·05·06·13. <b>Parked:</b> BIR filing calendar (.ics, D9) · SG InvoiceNow guide.</p>
+</div>
 
-    <div class="cat">
-      <div class="item"><div class="top"><span class="n">01</span><h3>BIR E-Invoicing Field Guide</h3></div>
-        <div><span class="fmt f-pdf">PDF · 9 pages</span></div>
-        <p>Who is covered, what “accredited” really means, 8 checks before 31 December, the 3 most-missed checks, industry pages and 7 questions for any provider.</p>
-        <div class="meta"><span>For <b>owners, finance teams</b></span><span class="gate lock">Unlocked</span><span class="st ok">Built · draft</span></div></div>
+<div class="box">
+  <h2><small>02</small>How it works</h2>
+  <div class="flow"><span>Ad · post · firm · sales</span><i>→</i><span>Toolkit page on technext.asia</span><i>→</i><span>4-field sign-up</span><i>→</i><span>All 14 unlocked + library link email</span><i>→</i><span>Each download tagged in CRM</span><i>→</i><span>Jeric follows up by item</span><i>→</i><span>Talk to BIR Expert Adviser</span></div>
+  <p class="foot" style="margin-top:10px">Same lead form system as landers (lead check + spam gate on). Files on technext.asia; templates also as Google Sheets “make a copy”; videos on YouTube, embedded. Open items (02, 10, 11) pull search and AI traffic into the form.</p>
+</div>
 
-      <div class="item"><div class="top"><span class="n">02</span><h3>E-Invoicing Coverage Self-Check</h3></div>
-        <div><span class="fmt f-html">HTML tool</span></div>
-        <p>Six yes/no questions in the browser. Shows which coverage line fits and a list of gaps to plan for. No score. “Email me my gap list” leads into the form.</p>
-        <div class="meta"><span>For <b>owners, sellers</b></span><span class="gate open">Open</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">03</span><h3>8-Check Team Tracker</h3></div>
-        <div><span class="fmt f-sheet">Excel + Sheets</span></div>
-        <p>The 8 checks as a shared tracker: owner, status, due date and notes for each check, so the finance team can split the work.</p>
-        <div class="meta"><span>For <b>finance teams</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">04</span><h3>Customer Master Data Clean-up Sheet</h3></div>
-        <div><span class="fmt f-sheet">Excel + Sheets</span></div>
-        <p>Paste your customer list. It flags missing or wrongly formatted TINs, missing branch codes and addresses, and duplicates. Fixes the hidden blocker behind clean e-invoices.</p>
-        <div class="meta"><span>For <b>finance staff</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">05</span><h3>BIR CAS Sample Reports Pack</h3></div>
-        <div><span class="fmt f-pdf">PDF · annotated</span></div>
-        <p>Sample books of accounts, 2307, SLSP and SAWT, each marked “Sample data” with plain notes on what a finance team checks.</p>
-        <div class="meta"><span>For <b>accountants</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">06</span><h3>2307 vs SAWT Tie-out Workbook</h3></div>
-        <div><span class="fmt f-sheet">Excel + Sheets</span></div>
-        <p>Match the 2307s you received against your SAWT and your books. Lists missing certificates per customer, ready for the follow-up email.</p>
-        <div class="meta"><span>For <b>accountants</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">07</span><h3>Month-End Close Checklist</h3></div>
-        <div><span class="fmt f-pdf">PDF</span><span class="fmt f-sheet">Sheets</span></div>
-        <p>The steps to close and lock a month: bank, receivables, payables, withholding, review and lock. Print it or run it as a sheet.</p>
-        <div class="meta"><span>For <b>finance teams</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">08</span><h3>Marketplace Payout Reconciliation Sheet</h3></div>
-        <div><span class="fmt f-sheet">Excel + Sheets</span></div>
-        <p>For Shopee, Lazada and TikTok Shop sellers: gross sales, platform fees and withheld tax from each payout statement, tied back to the books.</p>
-        <div class="meta"><span>For <b>online sellers</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">09</span><h3>Provider Quote Comparison Sheet</h3></div>
-        <div><span class="fmt f-sheet">Excel + Sheets</span></div>
-        <p>The 7 provider questions down the side, up to three quotes across. Shows what each quote includes and what it leaves out. No prices from us.</p>
-        <div class="meta"><span>For <b>owners</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">10</span><h3>BIR Terms in Plain English</h3></div>
-        <div><span class="fmt f-html">HTML page</span><span class="fmt f-pdf">PDF</span></div>
-        <p>CAS, CBA, EIS, ESP, EOPT, PTI, 2307, SLSP, SAWT and more, one line each, in plain words. Built to answer search and AI questions.</p>
-        <div class="meta"><span>For <b>everyone</b></span><span class="gate open">Open</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">11</span><h3>“E-invoicing in 3 minutes” shorts</h3></div>
-        <div><span class="fmt f-video">Video · 3 shorts</span></div>
-        <p>Three short explainers: who is covered, what accredited means, clean data first. Vertical cuts double as Reels and TikTok posts.</p>
-        <div class="meta"><span>For <b>owners</b></span><span class="gate open">Open</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">12</span><h3>Walkthrough: from one sale to your BIR outputs</h3></div>
-        <div><span class="fmt f-video">Video · about 8 min</span></div>
-        <p>Screen demo with sample data: one sales invoice posted, then the books, 2307, SLSP and SAWT that come from the same entry. Shows a proper set-up without a sales pitch.</p>
-        <div class="meta"><span>For <b>finance teams</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">13</span><h3>Masterclass: year-end BIR e-invoicing for finance teams</h3></div>
-        <div><span class="fmt f-video">Video · 30 min</span><span class="fmt f-pdf">Slides PDF</span></div>
-        <p>A recorded session by our BIR Compliance Expert, with the slides as a PDF. Covers coverage, data clean-up, outputs and the questions finance teams ask most.</p>
-        <div class="meta"><span>For <b>finance teams, firms</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-
-      <div class="item"><div class="top"><span class="n">14</span><h3>Accounting Firm Client Kit</h3></div>
-        <div><span class="fmt f-pdf">PDF briefing</span><span class="fmt f-sheet">Email template</span></div>
-        <p>A client briefing PDF, a ready email the firm sends to its clients and a link to the Coverage Self-Check, so the firm can brief every client in one go.</p>
-        <div class="meta"><span>For <b>accounting firms</b></span><span class="gate lock">Unlocked</span><span class="st no">To build</span></div></div>
-    </div>
-
-    <h3 style="margin-top:44px">Packs: the same items, grouped for each reader</h3>
-    <p style="margin-top:8px;font-size:16px">Packs are filters on the toolkit page and ad angles, not new materials.</p>
-    <div class="tw"><table>
-      <tr><th>Pack</th><th>Items</th><th>Ad hook idea</th></tr>
-      <tr><td><b>Owner Pack</b></td><td>02 · 01 · 09 · 11</td><td>Check your coverage in two minutes</td></tr>
-      <tr><td><b>Finance Team Pack</b></td><td>03 · 04 · 05 · 06 · 07 · 12</td><td>Six free files for a cleaner year-end close</td></tr>
-      <tr><td><b>Online Seller Pack</b></td><td>02 · 08 · 01</td><td>Reconcile every marketplace payout</td></tr>
-      <tr><td><b>Accounting Firm Pack</b></td><td>14 · 10 · 05 · 06 · 13</td><td>Brief all your clients on e-invoicing at once</td></tr>
-    </table></div>
+<div class="g2">
+  <div class="box">
+    <h2><small>03</small>What downloads tell sales</h2>
+    <table>
+      <tr><th>Took</th><th>Means</th><th>Call</th></tr>
+      <tr><td><b>09</b> Quotes</td><td>Buying now</td><td>Same day</td></tr>
+      <tr><td><b>04</b> Master data</td><td>Prepping for EIS</td><td>1 working day</td></tr>
+      <tr><td><b>06</b> 2307 tie-out</td><td>Quarter-end pain</td><td>1 working day</td></tr>
+      <tr><td><b>08</b> Payouts</td><td>Online seller, covered</td><td>1 working day</td></tr>
+      <tr><td><b>12</b> or 3+ items</td><td>Engaged</td><td>Same day</td></tr>
+      <tr><td><b>14</b> Firm kit</td><td>Partner</td><td>Partner talk</td></tr>
+    </table>
+    <p class="foot" style="margin-top:8px">CRM: tag “Lead magnet · BIR Toolkit” + one tag per item, salesperson Jeric (auto).</p>
   </div>
-</section>
-
-<!-- HOW -->
-<section id="how">
-  <div class="wrap">
-    <div class="eyebrow">How it works</div>
-    <h2>From first click to a <span class="hl">booked call</span></h2>
-    <div class="flow">
-      <div class="card"><h3>Find</h3><p>Ad, post, accounting firm, sales message or a line on our landers.</p></div>
-      <div class="card"><h3>Toolkit page</h3><p>Previews of all 14 items. Open items work straight away.</p></div>
-      <div class="card"><h3>One sign-up</h3><p>Email, mobile, full name, company. Optional tick for BIR updates.</p></div>
-      <div class="card"><h3>Library unlocked</h3><p>Downloads appear on the page. An email sends a personal library link.</p></div>
-      <div class="card"><h3>Downloads tracked</h3><p>Each download adds a tag on the lead in the CRM.</p></div>
-      <div class="card"><h3>Follow-up</h3><p>Jeric opens with the item they took. Every item ends with “Talk to BIR Expert Adviser”.</p></div>
-    </div>
-
-    <div class="grid2">
-      <div class="card"><h3>Sign-up and unlock</h3><p>The form uses the same lead system as our landers, so the lead check and spam gate stay on. After submit, the page unlocks every download in that browser. The welcome email carries a personal library link, so they can come back on any device.</p></div>
-      <div class="card"><h3>Where files live</h3><p>PDFs and Excel files are hosted on technext.asia. Each template also has a Google Sheets “make a copy” link. Videos sit on YouTube (shorts public, walkthrough and masterclass unlisted) and play on the toolkit page.</p></div>
-      <div class="card"><h3>Open items pull people in</h3><p>The Self-Check and the BIR Terms page need no sign-up. They answer the questions people search for, then offer “Email me my gap list” or “Get the full toolkit” at the end.</p></div>
-      <div class="card"><h3>Every item sells the call, softly</h3><p>Each PDF, sheet and video ends the same way: what this item cannot fix on its own, then “Talk to BIR Expert Adviser. 15 minutes, online.” with the booking link and QR code.</p></div>
-    </div>
+  <div class="box">
+    <h2><small>04</small>Emails <span style="font:500 12px Inter;color:var(--muted)">(after welcome: opt-ins only)</span></h2>
+    <table>
+      <tr><th>#</th><th>Gives</th></tr>
+      <tr><td><b>1</b></td><td>Library link · start with 02 then 01</td></tr>
+      <tr><td><b>2</b></td><td>04 Clean your customer list first</td></tr>
+      <tr><td><b>3</b></td><td>06 + 05 Quarter-end without the 2307 chase</td></tr>
+      <tr><td><b>4</b></td><td>09 Before you sign any quote · book a call</td></tr>
+      <tr><td><b>5</b></td><td>12/13 video · 5 Days* BIR CAS Set-Up</td></tr>
+      <tr><td><b>Mo.</b></td><td>New in the toolkit</td></tr>
+    </table>
+    <p class="foot" style="margin-top:8px">Sellers (08) get the seller version; firms (14) get partner emails.</p>
   </div>
-</section>
+</div>
 
-<!-- PAGE MOCK -->
-<section class="alt" id="page">
-  <div class="wrap">
-    <div class="eyebrow">The toolkit page</div>
-    <h2>What visitors <span class="hl">will see</span></h2>
-    <p class="lead">A new page on technext.asia in the site’s own look. Wireframe below; final design follows the live site.</p>
-    <div class="mock" aria-label="Wireframe of the toolkit page">
-      <div class="mbar"><i></i><i></i><i></i><span>technext.asia/bir-toolkit</span></div>
-      <div class="mbody">
-        <div class="mhero">
-          <div>
-            <div class="eyebrow" style="font-size:11px">Free · 14 tools for finance teams</div>
-            <h4>The Free <span class="hl">BIR Toolkit</span></h4>
-            <p>Guides, templates, videos and a coverage self-check for the BIR EIS <span class="nw">(E-Invoicing)</span> Deadline: 31 Dec 2026 and every month after.</p>
-          </div>
-          <div class="mform">
-            <div class="f">Work email</div><div class="f">Mobile number</div><div class="f">Full name</div><div class="f">Company</div>
-            <div class="b">Unlock all 14 tools</div>
-            <small>☐ Send me BIR updates (optional)</small>
-          </div>
-        </div>
-        <div class="chips">
-          <span class="chip on">All</span><span class="chip">Owner Pack</span><span class="chip">Finance Team Pack</span><span class="chip">Online Seller Pack</span><span class="chip">Accounting Firm Pack</span><span class="chip">PDF</span><span class="chip">Templates</span><span class="chip">Video</span>
-        </div>
-        <div class="mgrid">
-          <div class="mcard"><div class="th"></div><b>Coverage Self-Check</b><em style="color:var(--ok)">Open · start here</em></div>
-          <div class="mcard"><div class="th"></div><b>E-Invoicing Field Guide</b><em style="color:var(--b700)">Unlock with sign-up</em></div>
-          <div class="mcard"><div class="th"></div><b>Master Data Clean-up Sheet</b><em style="color:var(--b700)">Unlock with sign-up</em></div>
-          <div class="mcard"><div class="th"></div><b>2307 vs SAWT Workbook</b><em style="color:var(--b700)">Unlock with sign-up</em></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CRM + SALES -->
-<section id="sales">
-  <div class="wrap">
-    <div class="eyebrow">CRM and sales</div>
-    <h2>What each download <span class="hl">tells sales</span></h2>
-    <div class="grid2">
-      <div class="card"><h3>In the CRM</h3><p>Lead tagged “Lead magnet · BIR Toolkit”, status New, salesperson Jeric (automatic). Each download adds an item tag, for example “Toolkit · 06 2307 workbook”. The tags show the pain before the first call.</p></div>
-      <div class="card"><h3>Who to call first</h3><p><b>Same day:</b> downloaded the Quote Comparison Sheet, watched the walkthrough, or took 3+ items. <b>Within one working day:</b> everyone else. Accounting firms get a partner conversation, not a sales call.</p></div>
-    </div>
-    <div class="tw"><table>
-      <tr><th>They downloaded</th><th>What it likely means</th><th>Jeric’s opener</th></tr>
-      <tr><td><b>09 Quote Comparison</b></td><td>Comparing providers now. Hottest lead</td><td>“Want a second view on the quotes you have?”</td></tr>
-      <tr><td><b>04 Master Data Clean-up</b></td><td>Preparing data for e-invoicing</td><td>“How many customer records are missing TINs?”</td></tr>
-      <tr><td><b>06 2307 Tie-out</b></td><td>Quarter-end pain, outputs rebuilt by hand</td><td>“Are your 2307s still matched by hand each quarter?”</td></tr>
-      <tr><td><b>08 Payout Sheet</b></td><td>Online seller, covered by the deadline</td><td>“Which platforms do you sell on, and how do payouts reach your books?”</td></tr>
-      <tr><td><b>05 Sample Reports / 12 Walkthrough</b></td><td>Wants to see what a proper set-up produces</td><td>“Shall we look at your current outputs side by side?”</td></tr>
-      <tr><td><b>14 Firm Client Kit</b></td><td>Accounting firm, possible partner</td><td>“How many of your clients are covered by 31 December?”</td></tr>
-      <tr><td><b>Open items only (02, 10)</b></td><td>Early research stage</td><td>Email nurture first; call if they open the welcome email twice</td></tr>
-    </table></div>
-  </div>
-</section>
-
-<!-- EMAILS -->
-<section class="alt" id="emails">
-  <div class="wrap">
-    <div class="eyebrow">Emails</div>
-    <h2>One useful item <span class="hl">per email</span></h2>
-    <p class="lead">The welcome email goes to everyone. The rest go only to people who ticked “send me BIR updates”, from a small Brevo automation. Replies go to hello@ and on to Jeric the same day.</p>
-    <div class="tw"><table>
-      <tr><th>Email</th><th>Subject idea</th><th>What it gives</th></tr>
-      <tr><td><b class="nw">1 · Welcome</b></td><td>Your BIR Toolkit is ready</td><td>Personal library link. “Start here”: Self-Check, then the Field Guide.</td></tr>
-      <tr><td><b>2</b></td><td>Clean your customer list first</td><td>04 Master Data Clean-up Sheet, with the three errors we see most.</td></tr>
-      <tr><td><b>3</b></td><td>Quarter-end without the 2307 chase</td><td>06 Tie-out Workbook and 05 Sample Reports Pack.</td></tr>
-      <tr><td><b>4</b></td><td>Before you sign any quote</td><td>09 Quote Comparison Sheet and the 7 questions. Book-a-call button.</td></tr>
-      <tr><td><b>5</b></td><td>Watch: from one sale to your BIR outputs</td><td>12 Walkthrough or 13 Masterclass. Offer: 5 Days* BIR CAS Set-Up, with the footnote.</td></tr>
-      <tr><td><b>Monthly</b></td><td>New in the toolkit</td><td>One new or updated item. Keeps the list warm after 31 December.</td></tr>
-    </table></div>
-    <p class="note"><b>Behaviour switch.</b> Someone who downloads 08 gets the seller version of emails 2 to 4. An accounting firm (14) gets partner emails instead of the sales sequence.</p>
-  </div>
-</section>
-
-<!-- DISTRIBUTION -->
-<section id="distribution">
-  <div class="wrap">
-    <div class="eyebrow">Distribution</div>
-    <h2>Where people <span class="hl">find it</span></h2>
-    <div class="tw"><table>
-      <tr><th>Channel</th><th>How</th><th>Needs OK</th></tr>
-      <tr><td><b>Facebook ads</b></td><td>New campaign “Lead Magnet · BIR Toolkit”, Feed only, run as Page posts. One ad per pack (Owner, Finance Team, Online Seller) to test which pulls best. Active ads untouched.</td><td><span class="st wait">D6</span></td></tr>
-      <tr><td><b>Short videos</b></td><td>The three shorts (11) as Reels, TikTok and YouTube Shorts, each ending with the toolkit link.</td><td><span class="st no">Plan OK</span></td></tr>
-      <tr><td><b>LinkedIn</b></td><td>Field Guide pages as a document post; one template a week as a post, link in the first comment.</td><td><span class="st no">Plan OK</span></td></tr>
-      <tr><td><b>FB Page + tax groups</b></td><td>Value-first posts (a tip from one item). “Message us TOOLKIT” and we send the link by Messenger, which keeps the 2 free link posts a month.</td><td><span class="st wait">D7</span></td></tr>
-      <tr><td><b>Accounting firms</b></td><td>Sales offers the Firm Client Kit (14) to firms, starting with firms in the CRM and the research lead list.</td><td><span class="st wait">D8</span></td></tr>
-      <tr><td><b>technext.asia</b></td><td>The toolkit page, plus “Not ready to talk? Get the free toolkit” under each lander form. Main CTA stays “Talk to BIR Expert Adviser”.</td><td><span class="st wait">D4</span></td></tr>
-      <tr><td><b>Sales</b></td><td>Jeric sends the matching item to cold prospects and the research leads; the booking confirmation page suggests items to read before the call.</td><td><span class="st no">Plan OK</span></td></tr>
-      <tr><td><b>Search and AI answers</b></td><td>The open Self-Check and BIR Terms page are built to be found and quoted for “who is covered by BIR e-invoicing” questions.</td><td><span class="st no">Plan OK</span></td></tr>
-    </table></div>
-  </div>
-</section>
-
-<!-- MEASURE -->
-<section class="alt" id="measure">
-  <div class="wrap">
-    <div class="eyebrow">Measure</div>
-    <h2>How we know <span class="hl">it works</span></h2>
-    <div class="tw"><table>
-      <tr><th>Measure</th><th>Target</th><th>Why</th></tr>
-      <tr><td><b>Toolkit page sign-up rate</b> (cold Facebook)</td><td>15% or more</td><td>Cold pages usually convert 5 to 15%; 14 tools behind one form should sit at the top of that range.</td></tr>
-      <tr><td><b>Cost per sign-up</b></td><td>US$3 or less</td><td>Below half of today’s ~US$8 per booking lead from Feed.</td></tr>
-      <tr><td><b>Real leads</b> (pass the lead check)</td><td>70% or more</td><td>Form-only ad leads were about 20% real; a useful download filters out the rest.</td></tr>
-      <tr><td><b>Items per lead</b></td><td>2 or more</td><td>Shows the library is used, not just collected.</td></tr>
-      <tr><td><b>Calls booked within 14 days</b></td><td>15% of sign-ups</td><td>The number that matters. Counted from the CRM tag.</td></tr>
-    </table></div>
-    <div class="grid2">
-      <div class="card"><h3>Ad stop rule</h3><p>After 7 days or US$100 on an ad, if cost per sign-up is over US$6 or fewer than half the leads are real, pause that ad and fix the page or the angle before spending more.</p></div>
-      <div class="card"><h3>Keep, fix or retire each item</h3><p>After its first 100 sign-ups, an item taken by fewer than 1 in 10 people, and never taken before a booked call, gets reworked or removed. The top items get their own ads.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- QUALITY -->
-<section>
-  <div class="wrap">
-    <div class="eyebrow">Quality rules</div>
-    <h2>Every item, <span class="hl">every time</span></h2>
-    <ul class="rules">
-      <li>Checked line by line by our BIR Compliance Expert before it goes in the library</li>
-      <li>“Facts as of” date on every item; reviewed when a BIR rule changes</li>
-      <li>One cover and page style for all items, in the technext.asia look, named “TechNext BIR Toolkit · item name”</li>
-      <li>All examples marked “Sample data”; no client names, no real figures</li>
-      <li>Templates tested with sample data, formulas locked, an instructions tab first</li>
-      <li>Deadline always “BIR EIS (E-Invoicing) Deadline: 31 Dec 2026”; no 30 January or ORUS dates</li>
-      <li>Not affiliated with, accredited by or acting for the BIR; no “compliant”, “ready” or scores</li>
-      <li>No EIS connection promise; we assess the options and quote any connection separately</li>
-      <li>Offer is “5 Days* BIR CAS Set-Up” with the footnote; no fixed prices; Odoo never called free</li>
-      <li>No Odoo or ERP in page titles, descriptions or keywords; accountant language, no tech terms</li>
-      <li>No people in ads or posters; ads in English, command CTAs, no questions, no colons</li>
-      <li>Every item ends with “Talk to BIR Expert Adviser. 15 minutes, online.”</li>
+<div class="g3">
+  <div class="box">
+    <h2><small>05</small>Distribution</h2>
+    <ul>
+      <li><b>FB ads</b> · new campaign, Feed, 1 ad per pack (D6)</li>
+      <li><b>Shorts</b> · Reels, TikTok, YT Shorts</li>
+      <li><b>LinkedIn</b> · guide as document post, 1 template/week</li>
+      <li><b>FB groups</b> · tip + “Message us TOOLKIT” (D7)</li>
+      <li><b>Firms</b> · Client Kit to partner firms (D8)</li>
+      <li><b>Site</b> · toolkit page + line under lander forms (D4)</li>
+      <li><b>Sales</b> · matching item to prospects</li>
     </ul>
   </div>
-</section>
-
-<!-- BUILD ORDER -->
-<section class="alt" id="build">
-  <div class="wrap">
-    <div class="eyebrow">Build order</div>
-    <h2>Three sets, <span class="hl">most valuable first</span></h2>
-    <p class="lead">No dates yet. Each set goes live only after your yes and the expert check.</p>
-    <div class="wave"><h3>Set 1 · Launch set (6 items)</h3><p>01 Field Guide (built, draft) · 02 Coverage Self-Check · 03 8-Check Tracker · 04 Master Data Clean-up · 09 Quote Comparison · 10 BIR Terms. Plus the toolkit page and the welcome email. Enough to launch: open tools for reach, gated tools for owners and finance staff.</p></div>
-    <div class="wave"><h3>Set 2 · Finance depth (5 items)</h3><p>05 Sample Reports Pack · 06 2307 Tie-out · 07 Close Checklist · 08 Payout Sheet · 11 Shorts. Opens the Finance Team and Online Seller packs and their ads.</p></div>
-    <div class="wave"><h3>Set 3 · Video and partners (3 items)</h3><p>12 Walkthrough · 13 Masterclass · 14 Firm Client Kit. Opens the Accounting Firm Pack and the partner channel.</p></div>
-    <p class="note"><b>Parked ideas.</b> BIR filing calendar (.ics file), held because it would show dates other than 31 December (see D9). Singapore InvoiceNow starter guide, for the SG audience later; we are not an InvoiceNow Access Point.</p>
+  <div class="box">
+    <h2><small>06</small>Targets</h2>
+    <ul>
+      <li><b>15%+</b> page sign-up rate</li>
+      <li><b>≤ US$3</b> per sign-up</li>
+      <li><b>70%+</b> real leads</li>
+      <li><b>2+</b> items per lead</li>
+      <li><b>15%</b> book a call in 14 days</li>
+      <li><b>Stop:</b> 7 days/US$100, &gt;US$6 or &lt;50% real → pause</li>
+      <li><b>Item cut:</b> &lt;1 in 10 take it after 100 sign-ups</li>
+    </ul>
   </div>
-</section>
-
-<!-- DECISIONS -->
-<section id="decisions">
-  <div class="wrap">
-    <div class="eyebrow">Owner decisions</div>
-    <h2>What we need <span class="hl">from you</span></h2>
-    <p class="lead">Nothing below is built or changed until you say yes.</p>
-    <div class="card" style="margin-top:24px;padding:8px 24px">
-      <div class="dec"><b>D1</b><div>Approve the toolkit model: one library, one free sign-up, in place of a single PDF.</div></div>
-      <div class="dec"><b>D2</b><div>Approve the 14-item catalogue. Tell us any item to drop or add.</div></div>
-      <div class="dec"><b>D3</b><div>Open items: 02 Self-Check, 10 BIR Terms, 11 Shorts. Everything else unlocked by the sign-up.</div></div>
-      <div class="dec"><b>D4</b><div>New toolkit page on technext.asia and the “Get the free toolkit” line under lander forms. Live site change.</div></div>
-      <div class="dec"><b>D5</b><div>Form stays at 4 required fields (email, mobile, full name, company) plus an optional updates tick. Reader type is read from downloads, not asked.</div></div>
-      <div class="dec"><b>D6</b><div>New Facebook campaign for the toolkit at US$15/day, Feed only, one ad per pack. Active campaigns untouched.</div></div>
-      <div class="dec"><b>D7</b><div>Which posts use the month’s 2 free Facebook Page link posts; others use “Message us TOOLKIT”.</div></div>
-      <div class="dec"><b>D8</b><div>Offer the Firm Client Kit to accounting and bookkeeping firms as a partner channel.</div></div>
-      <div class="dec"><b>D9</b><div>BIR filing calendar: allow other BIR dates inside the toolkit only, or keep it parked.</div></div>
-      <div class="dec"><b>D10</b><div>Masterclass: record only, or run it live once and use the replay.</div></div>
-    </div>
+  <div class="box">
+    <h2><small>07</small>Build sets</h2>
+    <ul>
+      <li><b>Set 1</b> · 01 02 03 04 09 10 + toolkit page + welcome email</li>
+      <li><b>Set 2</b> · 05 06 07 08 11</li>
+      <li><b>Set 3</b> · 12 13 14</li>
+    </ul>
+    <p class="foot" style="margin-top:8px">No dates. Each set goes live after owner yes + expert check.</p>
   </div>
-</section>
+</div>
 
-<footer><div class="wrap">
-  TechNext Asia · BIR Toolkit lead magnet plan · 3 Dec 2026 · Internal planning page, not indexed. Built on the Market Needs Research (3 Dec 2026). Item 01, the Field Guide draft: <a href="technext-bir-e-invoicing-field-guide.pdf">PDF</a>. Facts as of 3 Dec 2026; recheck before quoting to clients.
-</div></footer>
-</body>
+<div class="box">
+  <h2><small>08</small>Rules on every item</h2>
+  <div class="chips">
+    <span>Checked by our BIR Compliance Expert</span><span>“Facts as of” date</span><span>“Sample data”, no client names</span><span>Deadline: BIR EIS (E-Invoicing) 31 Dec 2026 only</span><span>Not affiliated with the BIR</span><span>No compliant / ready / scores</span><span>No EIS connection promise</span><span>5 Days* + footnote</span><span>No fixed prices · Odoo never free</span><span>No Odoo/ERP in titles</span><span>No people in ads</span><span>Ends: Talk to BIR Expert Adviser</span>
+  </div>
+</div>
+
+<div class="box">
+  <h2><small>09</small>Owner decisions</h2>
+  <div class="dec">
+    <div><b>D1</b>Toolkit model: one library, one sign-up</div>
+    <div><b>D2</b>Approve 14 items (drop / add any)</div>
+    <div><b>D3</b>Open items: 02, 10, 11</div>
+    <div><b>D4</b>Toolkit page + lander line (live site)</div>
+    <div><b>D5</b>4 required fields + optional updates tick</div>
+    <div><b>D6</b>FB toolkit campaign US$15/day, Feed</div>
+    <div><b>D7</b>Use of the 2 free monthly Page link posts</div>
+    <div><b>D8</b>Firm Client Kit as partner channel</div>
+    <div><b>D9</b>Filing calendar: allow other dates or park</div>
+    <div><b>D10</b>Masterclass: recorded or live once</div>
+  </div>
+</div>
+
+<p class="foot">TechNext · BIR Toolkit plan · 3 Dec 2026 · internal, not indexed · from Market Needs Research 3 Dec · item 01 draft: <a href="technext-bir-e-invoicing-field-guide.pdf">Field Guide PDF</a>. Nothing live on ads, site or CRM.</p>
+</div></body>
 </html>
