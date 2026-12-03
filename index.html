@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<title>TechNext Lead Magnet Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#3167CA;--b700:#1E4691;--b300:#6FA0F5;--b100:#DDE7F8;--b050:#EAF0FB;--ink:#1F1F3D;--body:#4C4C63;--muted:#8888A0;--line:#E7E4E9;--alt:#FAF9FB;--ok:#137A4A;--ok050:#E7F4EC;--red:#D93A30;--red050:#FCECEB;--amber:#A96B00;--amber050:#FDF6E9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--body);background:#fff}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+header.nav img{height:30px}
+header.nav nav{margin-left:auto;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+header.nav nav a{font:600 14px/1 Inter;color:var(--body);text-decoration:none}
+header.nav nav a:hover{color:var(--blue)}
+section{padding:72px 0}
+section.alt{background:var(--alt)}
+section.tint{background:linear-gradient(180deg,#F7FAFF 0%,#E4EDFB 100%)}
+.eyebrow{font:700 13px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.02em}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.06;font-weight:800;padding-bottom:4px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:800;padding-bottom:4px}
+h3{font-size:20px;line-height:1.3;font-weight:700}
+.hl{color:var(--blue)}
+.lead{font-size:19px;max-width:760px;margin-top:16px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pill{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 Inter;border-radius:999px;padding:10px 14px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.pill.red{background:var(--red050);color:var(--red);border-color:rgba(217,58,48,.25)}
+.pill.amber{background:var(--amber050);color:var(--amber);border-color:rgba(169,107,0,.25)}
+.pill.blue{background:var(--b050);color:var(--b700);border-color:var(--b100)}
+.dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;font:700 16px/1 Inter;border-radius:12px;padding:16px 22px;text-decoration:none;box-shadow:0 12px 28px -12px rgba(49,103,202,.55)}
+.btn.ghost{background:#fff;color:var(--blue);border:1.5px solid var(--b100);box-shadow:none}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:32px}
+.gal a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 12px 28px -18px rgba(31,31,61,.35);transition:transform .2s}
+.gal a:hover{transform:translateY(-3px)}
+.gal img{display:block;width:100%;height:auto}
+.gal span{display:block;font:600 13px/1.3 Inter;color:var(--ink);padding:10px 12px;border-top:1px solid var(--line)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.card p{margin-top:8px;font-size:16px}
+.card ul{margin:10px 0 0 18px;font-size:16px}
+.card li{margin:4px 0}
+.tw{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:15.5px;min-width:640px}
+th{text-align:left;font:700 13px/1.3 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--alt);padding:14px 16px;border-bottom:1px solid var(--line)}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:28px;counter-reset:f}
+.flow .card{padding:18px;position:relative}
+.flow .card:before{counter-increment:f;content:counter(f,decimal-leading-zero);display:block;font:800 22px/1 "Plus Jakarta Sans";color:var(--b300);margin-bottom:10px}
+.flow h3{font-size:16px}
+.flow p{font-size:14.5px}
+.note{display:block;background:var(--amber050);border:1px solid rgba(169,107,0,.22);border-radius:14px;padding:16px 20px;color:#5d4500;margin-top:24px;font-size:16px}
+.note b{color:#4a3700}
+.ad{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:24px;font-size:16px}
+.ad div{margin-top:10px}
+.ad small{display:inline-block;width:110px;font:700 12px/1 Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dec{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.dec:last-child{border-bottom:0}
+.dec>b{font:800 18px/1.2 "Plus Jakarta Sans";color:var(--blue)}
+.rules{columns:2;column-gap:32px;margin-top:24px;padding-left:18px}
+.rules li{margin:6px 0;break-inside:avoid}
+.st{display:inline-block;font:700 12px/1 Inter;border-radius:999px;padding:6px 10px;white-space:nowrap}
+.st.ok{background:var(--ok050);color:var(--ok)}.st.wait{background:var(--amber050);color:var(--amber)}.st.no{background:var(--b050);color:var(--b700)}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--muted)}
+@media (max-width:860px){.grid2,.grid3{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.rules{columns:1}section{padding:52px 0}}
+@media (max-width:520px){.flow{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;gap:10px}header.nav nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <img src="logo-horizontal.png" alt="TechNext">
+  <nav>
+    <a href="#magnet">Lead magnet</a><a href="#why">Why this format</a><a href="#facts">Fact-check</a><a href="#capture">Capture</a><a href="#nurture">Emails</a><a href="#distribution">Distribution</a><a href="#targets">Targets</a><a href="#timeline">Timeline</a><a href="#decisions">Decisions</a>
+  </nav>
+</div></header>
+
+<!-- HERO -->
+<section class="tint">
+  <div class="wrap">
+    <div class="eyebrow">Lead magnet kit · December 2026</div>
+    <h1>The BIR <span class="hl">E-Invoicing</span> Field Guide</h1>
+    <p class="lead">A free 9-page guide for business owners and finance teams, built from our 3 Dec market research. It answers the four questions buyers keep asking, gives 8 checks before the <b>BIR EIS (E-Invoicing) Deadline: 31 Dec 2026</b>, and leads to a 15-minute call with a BIR Expert Adviser. This page holds the guide and the whole plan to run it.</p>
+    <div class="pills">
+      <span class="pill amber"><span class="dot"></span>Draft · waiting for Neil’s fact-check</span>
+      <span class="pill blue"><span class="dot"></span>8 owner decisions open</span>
+      <span class="pill"><span class="dot" style="color:var(--muted)"></span>Nothing live on ads, site or CRM</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="technext-bir-e-invoicing-field-guide.pdf" download>Download the PDF guide</a>
+      <a class="btn ghost" href="#decisions">Go to owner decisions</a>
+    </div>
+  </div>
+</section>
+
+<!-- MAGNET -->
+<section id="magnet">
+  <div class="wrap">
+    <div class="eyebrow">The lead magnet</div>
+    <h2>9 pages, made for a <span class="hl">phone screen</span></h2>
+    <p class="lead">Portrait 4:5 pages (1080 × 1350). The same file works as the download, a LinkedIn document post and a Facebook carousel. Tap a page to open it full size.</p>
+    <div class="gal">
+      <a href="pages/01-technext-bir-e-invoicing-field-guide-cover.png" target="_blank"><img loading="lazy" src="pages/01-technext-bir-e-invoicing-field-guide-cover.png" alt="Page 1, cover"><span>01 · Cover and contents</span></a>
+      <a href="pages/02-technext-bir-e-invoicing-field-guide-why-this-guide.png" target="_blank"><img loading="lazy" src="pages/02-technext-bir-e-invoicing-field-guide-why-this-guide.png" alt="Page 2"><span>02 · Four questions buyers ask</span></a>
+      <a href="pages/03-technext-bir-e-invoicing-field-guide-coverage.png" target="_blank"><img loading="lazy" src="pages/03-technext-bir-e-invoicing-field-guide-coverage.png" alt="Page 3"><span>03 · Covered or exempt</span></a>
+      <a href="pages/04-technext-bir-e-invoicing-field-guide-myths.png" target="_blank"><img loading="lazy" src="pages/04-technext-bir-e-invoicing-field-guide-myths.png" alt="Page 4"><span>04 · Four things buyers get wrong</span></a>
+      <a href="pages/05-technext-bir-e-invoicing-field-guide-8-checks.png" target="_blank"><img loading="lazy" src="pages/05-technext-bir-e-invoicing-field-guide-8-checks.png" alt="Page 5"><span>05 · 8 checks (printable)</span></a>
+      <a href="pages/06-technext-bir-e-invoicing-field-guide-most-missed.png" target="_blank"><img loading="lazy" src="pages/06-technext-bir-e-invoicing-field-guide-most-missed.png" alt="Page 6"><span>06 · Three checks most teams miss</span></a>
+      <a href="pages/07-technext-bir-e-invoicing-field-guide-by-industry.png" target="_blank"><img loading="lazy" src="pages/07-technext-bir-e-invoicing-field-guide-by-industry.png" alt="Page 7"><span>07 · What to check by industry</span></a>
+      <a href="pages/08-technext-bir-e-invoicing-field-guide-provider-questions.png" target="_blank"><img loading="lazy" src="pages/08-technext-bir-e-invoicing-field-guide-provider-questions.png" alt="Page 8"><span>08 · 7 questions for any provider</span></a>
+      <a href="pages/09-technext-bir-e-invoicing-field-guide-next-step.png" target="_blank"><img loading="lazy" src="pages/09-technext-bir-e-invoicing-field-guide-next-step.png" alt="Page 9"><span>09 · Talk to BIR Expert Adviser</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY FORMAT -->
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="eyebrow">Why this format</div>
+    <h2>What changed from the <span class="hl">1 Dec plan</span></h2>
+    <p class="lead">The 1 Dec plan proposed a 2-page A4 checklist. The research on 3 Dec showed what buyers actually ask, so the magnet grew into a short field guide that answers those questions in order.</p>
+    <div class="tw"><table>
+      <tr><th>Item</th><th>1 Dec plan</th><th>Now</th></tr>
+      <tr><td><b>Format</b></td><td>2-page A4 PDF checklist</td><td>9-page 4:5 swipe guide (PDF), readable on a phone, printable checklist on page 5</td></tr>
+      <tr><td><b>Name</b></td><td>BIR E-Invoicing Checklist for Finance Teams</td><td>The BIR E-Invoicing Field Guide</td></tr>
+      <tr><td><b>Content</b></td><td>Coverage + 8 checks</td><td>Coverage, myths vs facts, 8 checks, the 3 most-missed checks, industry pages, 7 provider questions, call to action</td></tr>
+      <tr><td><b>Re-use</b></td><td>PDF only; LinkedIn carousel built separately</td><td>Same 9 pages are the LinkedIn document post and Facebook carousel, no extra design</td></tr>
+      <tr><td><b>Sales use</b></td><td>Opener for Jeric</td><td>Page 5 becomes the call agenda: “Which boxes did you leave empty?”</td></tr>
+    </table></div>
+
+    <h3 style="margin-top:44px">Built from the research</h3>
+    <div class="tw"><table>
+      <tr><th>Research finding (3 Dec)</th><th>Where it lands in the guide</th></tr>
+      <tr><td>Compliance deadlines are the #1 reason to buy</td><td>Deadline pill on the cover; “before 31 December” on every key page</td></tr>
+      <tr><td>Reddit and FB tax groups ask “who is covered” and “who needs to e-invoice”</td><td>Page 3, coverage check with the micro-taxpayer exemption</td></tr>
+      <tr><td>Confusion over whether the BIR “accredits” software; RMC 110-2026 ESP accreditation</td><td>Page 4 myth 2; page 8 question 2. We never claim to be accredited</td></tr>
+      <tr><td>Messy POS exports and master data are the hidden blocker</td><td>Page 4 myth 3; checks 1 and 2</td></tr>
+      <tr><td>Price shock at implementation quotes (“ridiculous quote”)</td><td>Page 8, 7 questions that show what a quote covers. No prices, no discounts</td></tr>
+      <tr><td>Tier A industries: distribution, retail and e-commerce, accounting firms, manufacturing</td><td>Page 7, one card each</td></tr>
+      <tr><td>Fear of failed implementations, support after go-live</td><td>Page 8 question 7; page 6 check 8</td></tr>
+      <tr><td>Accounting firms are the channel to many SMEs</td><td>Page 7 card for firms; sales hands the guide to partner firms</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- FACT CHECK -->
+<section id="facts">
+  <div class="wrap">
+    <div class="eyebrow">Before anyone sees it</div>
+    <h2>Lines for <span class="hl">Neil to confirm</span></h2>
+    <p class="lead">Neil (BIR Compliance Expert) signs off every line below before the guide is used anywhere. Changes go back into the PDF and these pages.</p>
+    <div class="tw"><table>
+      <tr><th>Page</th><th>Line</th><th>Basis we used</th></tr>
+      <tr><td>3</td><td>Covered: CAS or CBA users, Large Taxpayers, online sellers. Micro taxpayers exempt</td><td>RR 11-2025 as amended by RR 26-2025; RMC 98-2026 (22 Sep 2026)</td></tr>
+      <tr><td>3</td><td>Micro taxpayer = gross sales below ₱3 million a year</td><td>RR 8-2024 classification</td></tr>
+      <tr><td>4</td><td>Accreditation under RMC 110-2026 is for e-invoicing service providers that send invoices for others; the company stays responsible</td><td>RMC 110-2026; FB tax-group explainer (3 Dec research)</td></tr>
+      <tr><td>4</td><td>Invoices, books, 2307, SLSP and SAWT should come from the same entries</td><td>Our CAS set-up framing (26 Nov)</td></tr>
+      <tr><td>5</td><td>All 8 checks, word for word</td><td>1 Dec plan draft</td></tr>
+      <tr><td>6</td><td>Check 3: if the registered CAS is not the system in use, ask the tax adviser what needs updating with the RDO</td><td>General CAS rule; wording kept cautious</td></tr>
+      <tr><td>9</td><td>Disclaimer, 5 Days* footnote, no-EIS-connection line</td><td>House rules R1 and R3; live site footnote</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- CAPTURE -->
+<section class="alt" id="capture">
+  <div class="wrap">
+    <div class="eyebrow">Capture and delivery</div>
+    <h2>From ad to <span class="hl">booked call</span></h2>
+    <div class="flow">
+      <div class="card"><h3>Ad or post</h3><p>Feed-only ad, LinkedIn document post, FB groups, emails, sales.</p></div>
+      <div class="card"><h3>Guide page</h3><p>New page on technext.asia: cover preview, 3 bullets, form.</p></div>
+      <div class="card"><h3>4-field form</h3><p>Email, mobile, full name, company. Optional tick for BIR updates.</p></div>
+      <div class="card"><h3>Instant PDF</h3><p>Opens on the thank-you card; auto-reply email sends a copy.</p></div>
+      <div class="card"><h3>Book the call</h3><p>Same card shows the calendar: “Talk to BIR Expert Adviser”.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>CRM</h3><p>Lead lands in Odoo through the same form system as the landers. Tag “Lead magnet · EIS field guide”, <code>utm_campaign=lead-magnet-eis-field-guide</code>, status New, salesperson Jeric (automatic). Lead check and spam gate stay on.</p></div>
+      <div class="card"><h3>Speed to lead</h3><p>Jeric calls or messages within one working day: “You downloaded the field guide. Which boxes on page 5 did you leave empty?” Status moves to Contacted.</p></div>
+      <div class="card"><h3>Tracking</h3><p>Meta Pixel Lead event (already live after cookie Accept) plus one row on the marketing dashboard: downloads, real leads, calls booked.</p></div>
+      <div class="card"><h3>Form rule</h3><p>Email and mobile first, then real full name and company, all required. No other fields.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NURTURE -->
+<section id="nurture">
+  <div class="wrap">
+    <div class="eyebrow">Nurture</div>
+    <h2>Four short emails <span class="hl">after the download</span></h2>
+    <p class="lead">Day 0 goes to everyone (it delivers the PDF). Days 2 to 9 go only to people who ticked “send me BIR updates”, from a small Brevo automation. Replies go to hello@ and on to Jeric the same day.</p>
+    <div class="tw"><table>
+      <tr><th>When</th><th>Subject idea</th><th>Job</th></tr>
+      <tr><td><b>Day 0</b></td><td>Your BIR e-invoicing field guide</td><td>Delivers the PDF (Odoo auto-reply). One line on booking a call.</td></tr>
+      <tr><td><b>Day 2</b></td><td>The three checks most finance teams miss</td><td>Value first: checks 3, 4 and 8 from page 6. Book-a-call button.</td></tr>
+      <tr><td><b>Day 5</b></td><td>7 questions to ask before you sign</td><td>Page 8 in email form, then what a 5 Days* BIR CAS Set-Up covers. Book-a-call button.</td></tr>
+      <tr><td><b>Day 9</b></td><td>31 December is close. Book 15 minutes now</td><td>Direct close. In January this one switches to Magnet B.</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- DISTRIBUTION -->
+<section class="alt" id="distribution">
+  <div class="wrap">
+    <div class="eyebrow">Distribution</div>
+    <h2>Where people <span class="hl">find it</span></h2>
+    <div class="tw"><table>
+      <tr><th>Channel</th><th>What</th><th>Cost</th><th>Needs OK</th></tr>
+      <tr><td><b>Facebook ads</b></td><td>New campaign “Lead Magnet · EIS Field Guide”, one ad run as a Page post, Feed placements only, 8 to 31 Dec. Active ads untouched.</td><td>US$15/day, about US$360</td><td><span class="st wait">D3</span></td></tr>
+      <tr><td><b>LinkedIn</b></td><td>The 9 pages as a document post, link in the first comment. Neil and Jeric share it.</td><td>0</td><td><span class="st no">Plan OK</span></td></tr>
+      <tr><td><b>FB Page + groups</b></td><td>Pages 3 and 5 as a value-first carousel. “Message us GUIDE” and we send the link by Messenger (keeps the 2 free link posts a month).</td><td>0</td><td><span class="st wait">D4</span></td></tr>
+      <tr><td><b>Landers + /bir-e-invoicing</b></td><td>A small “Not ready to talk? Get the field guide” line under each lander form. Main CTA stays “Talk to BIR Expert Adviser”.</td><td>Time only</td><td><span class="st wait">D5</span></td></tr>
+      <tr><td><b>Brevo emails</b></td><td>P.S. with the guide link in #42 (10 Dec) and #43 (14 Dec). #45 and #46 left as scheduled.</td><td>0</td><td><span class="st wait">D6</span></td></tr>
+      <tr><td><b>Sales</b></td><td>Jeric sends it to cold prospects, the 78 Tier A research leads and the 63 CAS buyer leads. Added to the “Read before the call” cards on the booking confirmation page.</td><td>0</td><td><span class="st no">Plan OK</span></td></tr>
+      <tr><td><b>Accounting firms</b></td><td>Offer firms the guide to pass to their clients (page 7 card), as the first step of a referral path.</td><td>0</td><td><span class="st wait">D8</span></td></tr>
+    </table></div>
+
+    <div class="ad">
+      <div class="eyebrow" style="margin:0">Ad copy draft · English, no questions, no colons, blunt first words</div>
+      <div><small>Primary text</small>GET THE FIELD GUIDE NOW. Eight checks your finance team must clear before the 31 December BIR EIS (E-Invoicing) Deadline. Who is covered, what accredited really means and 7 questions to ask any provider. Free 9-page guide for business owners and finance staff.</div>
+      <div><small>Headline</small>Download the free BIR e-invoicing field guide</div>
+      <div><small>Description</small>Checked by our BIR Compliance Expert. Not affiliated with the BIR.</div>
+      <div><small>Button</small>Download</div>
+      <div><small>Creative</small>Cover page (page 1) cropped to 4:5, no people. Use the description line only after Neil signs off.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TARGETS -->
+<section id="targets">
+  <div class="wrap">
+    <div class="eyebrow">Targets</div>
+    <h2>How we know it <span class="hl">works</span></h2>
+    <div class="tw"><table>
+      <tr><th>Measure</th><th>December target</th><th>Why this number</th></tr>
+      <tr><td><b>Guide page conversion</b> (cold Facebook)</td><td>15% or more</td><td>Cold traffic usually converts 5 to 15%; a 4-field form sits at the low end, so 15% is a stretch.</td></tr>
+      <tr><td><b>Cost per download</b></td><td>US$3 or less</td><td>Below half of today’s ~US$8 per booking lead from Feed.</td></tr>
+      <tr><td><b>Real leads</b> (pass the lead check)</td><td>70% or more</td><td>Ad 267 form leads were about 20% real.</td></tr>
+      <tr><td><b>Downloads in December</b></td><td>100</td><td>About US$360 at US$3, plus organic and sales.</td></tr>
+      <tr><td><b>Calls booked within 14 days</b></td><td>15% (about 15 calls)</td><td>Counted from the CRM tag. This is the number that matters.</td></tr>
+    </table></div>
+    <p class="note"><b>Stop rule.</b> After 7 days or US$100, if cost per download is over US$6 or fewer than half the leads are real, pause the ad and fix the page before spending more. <b>First test:</b> page headline “8 checks before 31 December” against “The BIR E-Invoicing Field Guide”, one test at a time.</p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="alt" id="timeline">
+  <div class="wrap">
+    <div class="eyebrow">Timeline</div>
+    <h2>Live in five days, <span class="hl">then January</span></h2>
+    <div class="tw"><table>
+      <tr><th>Date</th><th>Work</th><th>Who</th><th>Status</th></tr>
+      <tr><td><b>3 Dec</b></td><td>Field guide drafted from the research; PDF and page images rendered and checked</td><td>Rico</td><td><span class="st ok">Done</span></td></tr>
+      <tr><td><b>4 Dec</b></td><td>Neil fact-checks every line; owner and Sky decide D1 to D8</td><td>Neil, owner, Sky</td><td><span class="st wait">Waiting</span></td></tr>
+      <tr><td><b>5 Dec</b></td><td>Guide page, form, thank-you card with calendar, auto-reply with the PDF. Full test with a test lead, then archived</td><td>Rico</td><td><span class="st no">After yes</span></td></tr>
+      <tr><td><b>6–7 Dec</b></td><td>Ad creative and caption, Page post, LinkedIn document post, Brevo automation, owner preview</td><td>Rico</td><td><span class="st no">After yes</span></td></tr>
+      <tr><td><b>8 Dec</b></td><td>Live after owner yes. Change-log row added for the new campaign</td><td>Rico</td><td><span class="st no">After yes</span></td></tr>
+      <tr><td><b>14 and 21 Dec</b></td><td>Weekly review against targets and the stop rule</td><td>Rico, Jeric</td><td></td></tr>
+      <tr><td><b>15–23 Dec</b></td><td>Build Magnet B, the BIR CAS Sample Reports Pack (books, 2307, SLSP, SAWT annotated), same 4:5 format</td><td>Rico, Neil</td><td></td></tr>
+      <tr><td><b>31 Dec</b></td><td>Field guide retired; page redirects to Magnet B</td><td>Rico</td><td></td></tr>
+      <tr><td><b>5 Jan</b></td><td>Magnet B live on the same campaign with new creative, after owner yes</td><td>Rico</td><td></td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- DECISIONS -->
+<section id="decisions">
+  <div class="wrap">
+    <div class="eyebrow">Owner decisions</div>
+    <h2>What we need <span class="hl">from you</span></h2>
+    <p class="lead">Nothing below is built or changed until you say yes.</p>
+    <div class="card" style="margin-top:24px;padding:8px 24px">
+      <div class="dec"><b>D1</b><div>Approve the <b>BIR E-Invoicing Field Guide</b> (9-page 4:5 PDF) in place of the 2-page checklist, live 8 to 31 Dec. Then Magnet B, the Sample Reports Pack, from 5 Jan.</div></div>
+      <div class="dec"><b>D2</b><div>Keep the 4 required fields (email, mobile, full name, company) plus an optional “send me BIR updates” tick.</div></div>
+      <div class="dec"><b>D3</b><div>New Facebook campaign at US$15/day, Feed only, 8 to 31 Dec (about US$360). Active campaigns are not touched.</div></div>
+      <div class="dec"><b>D4</b><div>Which posts use December’s 2 free Facebook Page link posts. Groups and organic posts use “Message us GUIDE” instead.</div></div>
+      <div class="dec"><b>D5</b><div>Add the “Not ready to talk? Get the field guide” line on the landers and /bir-e-invoicing. Live site change; main CTA stays the same.</div></div>
+      <div class="dec"><b>D6</b><div>Add a P.S. with the guide link to Brevo emails #42 (10 Dec) and #43 (14 Dec).</div></div>
+      <div class="dec"><b>D7</b><div>Retire the “January List” PDF and its ad 283 poster from the Calm January plan (built on the 30 January ORUS date we no longer use).</div></div>
+      <div class="dec"><b>D8</b><div>Offer the guide to partner accounting and bookkeeping firms to pass to their clients, as a first referral step.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">House rules applied</div>
+    <h2>Rules every piece <span class="hl">follows</span></h2>
+    <ul class="rules">
+      <li>Deadline is always “BIR EIS (E-Invoicing) Deadline: 31 Dec 2026”. No 30 January, no ORUS dates</li>
+      <li>Offer is “5 Days* BIR CAS Set-Up” with the asterisk footnote</li>
+      <li>Not affiliated with, accredited by or acting for the BIR. No “compliant”, “ready” or scores</li>
+      <li>No EIS connection promise. We assess the options and quote any connection separately</li>
+      <li>Never claim TechNext is an accredited e-invoicing service provider</li>
+      <li>No fixed prices. Odoo never called free</li>
+      <li>No Odoo or ERP in page titles, descriptions or keywords</li>
+      <li>No people in ads or posters. Accountant language, no tech terms</li>
+      <li>Ads in English, command CTAs, no questions, no colons</li>
+      <li>CTA label “Talk to BIR Expert Adviser”; British spelling, adviser voice</li>
+    </ul>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  TechNext Asia · Lead Magnet Kit · 3 Dec 2026 · Internal planning page, not indexed. Sources: Lead Magnet Plan (1 Dec 2026) and Market Needs Research (3 Dec 2026), Drive 02. TechNext Folder / 38 and 43. Facts as of 3 Dec 2026; deadlines can move, so recheck before quoting to clients.
+</div></footer>
+</body>
+</html>
